@@ -2,6 +2,8 @@
 
 An animated splash screen for KDE Plasma 6 by **MarvinNation**.
 
+[View Aurora on OpenDesktop](https://www.opendesktop.org/p/2385334/)
+
 [Download Aurora 1.1](https://github.com/marvinduranr/Aurora-Splash/releases/download/v1.1/Aurora-1.1.zip) · [Watch the full animation](https://github.com/marvinduranr/Aurora-Splash/releases/download/v1.1/Aurora-1.1.mp4)
 
 ![Aurora above the sunlit edge of Earth](previews/Cover.png)
