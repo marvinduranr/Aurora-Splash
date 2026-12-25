@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel/Splash",
+    "KPlugin": {
+        "Id": "com.marvinnation.aurora",
+        "Name": "Aurora",
+        "Description": "An orbital interceptor awakens above Earth. Animated visor and Plasma startup indicators.",
+        "Authors": [
+            {
+                "Name": "MarvinNation"
+            }
+        ],
+        "Version": "1.1",
+        "License": "GPL-3.0-only",
+        "Website": "https://github.com/marvinduranr/Aurora-Splash"
+    },
+    "X-Plasma-APIVersion": "2"
+}
